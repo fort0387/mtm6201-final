@@ -1,0 +1,421 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Green Garden Restaurant — fresh, organic, vegetarian cuisine in a welcoming atmosphere." />
+  <title>Green Garden Restaurant | Home</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+
+  <!-- Custom CSS -->
+  <link href="css/main.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Skip Link for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ======== NAVBAR ======== -->
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html" aria-label="Green Garden Restaurant — go to home">
+          <span class="leaf-icon" aria-hidden="true"><span>🌿</span></span>
+          Green Garden
+        </a>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <a href="menu.html" class="btn btn-primary ms-lg-3 mt-2 mt-lg-0">Order Now</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======== MAIN ======== -->
+  <main id="main-content">
+
+    <!-- ---- Hero ---- -->
+    <section class="hero" aria-label="Welcome to Green Garden Restaurant">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-duration="900">
+            <span class="hero-badge">🌱 100 % Plant-Based</span>
+            <h1>
+              Eat Fresh,<br>
+              <span>Live Green</span>
+            </h1>
+            <p>
+              Handcrafted vegetarian dishes made from locally sourced, organic
+              ingredients. Every plate is a celebration of colour, flavour, and
+              nourishment.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="menu.html" class="btn btn-accent">Explore Menu</a>
+              <a href="contact.html" class="btn btn-outline-light" style="border-radius:2rem; padding:.85rem 2rem; font-weight:700; color:#fff; border-color:rgba(255,255,255,.55);">Reserve a Table</a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat"><strong>150+</strong><span>Dishes</span></div>
+              <div class="hero-stat"><strong>12yr</strong><span>Experience</span></div>
+              <div class="hero-stat"><strong>4.9★</strong><span>Rating</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-duration="900" data-aos-delay="150">
+            <div class="hero-img-wrap">
+              <picture>
+                <img src="images/backround home page.png"
+                     alt="Colourful fresh vegetable bowl with greens, tomatoes and grains"
+                     width="800" height="500" loading="eager" />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---- Feature Pills ---- -->
+    <section class="features-strip" aria-label="Our values">
+      <div class="container">
+        <div class="row row-cols-2 row-cols-sm-4 g-3 text-center">
+          <div class="col" data-aos="zoom-in" data-aos-delay="0">
+            <div class="feature-pill">
+              <div class="icon-circle" aria-hidden="true">🌱</div>
+              <span>Organic</span>
+            </div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="100">
+            <div class="feature-pill">
+              <div class="icon-circle" aria-hidden="true">💚</div>
+              <span>Healthy</span>
+            </div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="200">
+            <div class="feature-pill">
+              <div class="icon-circle" aria-hidden="true">✨</div>
+              <span>Fresh</span>
+            </div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="300">
+            <div class="feature-pill">
+              <div class="icon-circle" aria-hidden="true">📍</div>
+              <span>Local</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---- Popular Dishes ---- -->
+    <section class="py-5 py-lg-6" id="dishes" aria-labelledby="dishes-heading">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-label">What we serve</span>
+          <h2 class="section-title" id="dishes-heading">Popular Dishes</h2>
+          <div class="section-divider" role="presentation"></div>
+          <p class="text-muted mx-auto" style="max-width:520px;">
+            From light salads to hearty bowls — every dish is crafted with love and
+            the finest seasonal produce.
+          </p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+          <!-- Card 1 -->
+          <div class="col" data-aos="fade-up" data-aos-delay="0">
+            <article class="dish-card h-100">
+              <div class="dish-img-wrap">
+                <picture>
+                  <source media="(min-width:576px)"
+                          srcset="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&auto=format&fit=crop&q=75"
+                          sizes="(min-width:992px) 25vw, (min-width:576px) 50vw, 100vw" />
+                  <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&auto=format&fit=crop&q=75"
+                       alt="Chicken salad with mixed greens and lemon dressing"
+                       width="600" height="400" loading="lazy" />
+                </picture>
+              </div>
+              <div class="dish-body">
+                <span class="dish-tag">Salad</span>
+                <h3 class="dish-name">Chicken Salad</h3>
+                <p class="dish-desc">Crispy greens, grilled chicken strips, cherry tomatoes and a zesty lemon vinaigrette.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="dish-price">$9.99</span>
+                  <a href="menu.html" class="btn btn-sm btn-outline-primary" aria-label="Order Chicken Salad">Order</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col" data-aos="fade-up" data-aos-delay="80">
+            <article class="dish-card h-100">
+              <div class="dish-img-wrap">
+                <picture>
+                  <source media="(min-width:576px)"
+                          srcset="https://images.unsplash.com/photo-1604152135912-04a022e23696?w=600&auto=format&fit=crop&q=75"
+                          sizes="(min-width:992px) 25vw, (min-width:576px) 50vw, 100vw" />
+                  <img src="https://images.unsplash.com/photo-1604152135912-04a022e23696?w=400&auto=format&fit=crop&q=75"
+                       alt="Runch chicken bowl with rice and vegetables"
+                       width="600" height="400" loading="lazy" />
+                </picture>
+              </div>
+              <div class="dish-body">
+                <span class="dish-tag">Bowl</span>
+                <h3 class="dish-name">Runch Chicken Bowl</h3>
+                <p class="dish-desc">Brown rice, roasted vegetables, avocado and our house herb sauce in one hearty bowl.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="dish-price">$13.99</span>
+                  <a href="menu.html" class="btn btn-sm btn-outline-primary" aria-label="Order Runch Chicken Bowl">Order</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col" data-aos="fade-up" data-aos-delay="160">
+            <article class="dish-card h-100">
+              <div class="dish-img-wrap">
+                <picture>
+                  <source media="(min-width:576px)"
+                          srcset="https://images.unsplash.com/photo-1618774931289-5f7e49b4a8ee?w=600&auto=format&fit=crop&q=75"
+                          sizes="(min-width:992px) 25vw, (min-width:576px) 50vw, 100vw" />
+                  <img src="https://images.unsplash.com/photo-1618774931289-5f7e49b4a8ee?w=400&auto=format&fit=crop&q=75"
+                       alt="Sautéed vegetable medley with herbs"
+                       width="600" height="400" loading="lazy" />
+                </picture>
+              </div>
+              <div class="dish-body">
+                <span class="dish-tag">Vegetable</span>
+                <h3 class="dish-name">Sautéed Vege</h3>
+                <p class="dish-desc">Seasonal vegetables flash-sautéed with garlic, olive oil, and fresh garden herbs.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="dish-price">$10.99</span>
+                  <a href="menu.html" class="btn btn-sm btn-outline-primary" aria-label="Order Sautéed Vege">Order</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col" data-aos="fade-up" data-aos-delay="240">
+            <article class="dish-card h-100">
+              <div class="dish-img-wrap">
+                <picture>
+                  <source media="(min-width:576px)"
+                          srcset="https://images.unsplash.com/photo-1529543544282-ea669407fca3?w=600&auto=format&fit=crop&q=75"
+                          sizes="(min-width:992px) 25vw, (min-width:576px) 50vw, 100vw" />
+                  <img src="https://images.unsplash.com/photo-1529543544282-ea669407fca3?w=400&auto=format&fit=crop&q=75"
+                       alt="Quinoa salad with fresh vegetables and herbs"
+                       width="600" height="400" loading="lazy" />
+                </picture>
+              </div>
+              <div class="dish-body">
+                <span class="dish-tag">Salad</span>
+                <h3 class="dish-name">Quinoa Salad</h3>
+                <p class="dish-desc">Protein-packed tri-colour quinoa tossed with roasted chickpeas, cucumber and tahini.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="dish-price">$11.99</span>
+                  <a href="menu.html" class="btn btn-sm btn-outline-primary" aria-label="Order Quinoa Salad">Order</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5" data-aos="fade-up">
+          <a href="menu.html" class="btn btn-primary btn-lg">View Full Menu <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---- About Strip ---- -->
+    <section class="about-strip" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6" data-aos="fade-right">
+            <span class="section-label" style="background:rgba(255,255,255,.18); color:#c8e6c9;">Our Story</span>
+            <h2 id="about-heading" class="mt-2 mb-3">Food That Loves<br>the Planet Back</h2>
+            <p>
+              Green Garden was born from a simple belief: that eating well and eating
+              ethically should be the same thing. We partner with local farmers to bring
+              you seasonal ingredients at their peak of freshness — no shortcuts, no
+              compromises.
+            </p>
+            <p>
+              Every recipe is developed with nutritionists to ensure your meal is as
+              nourishing as it is delicious. Join us and taste the difference.
+            </p>
+            <a href="contact.html" class="btn btn-accent mt-2">Make a Reservation</a>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="150">
+            <div class="row g-3">
+              <div class="col-6">
+                <picture>
+                  <source media="(min-width:576px)"
+                          srcset="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=500&auto=format&fit=crop&q=75"
+                          sizes="25vw" />
+                  <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=300&auto=format&fit=crop&q=75"
+                       alt="Chef preparing fresh ingredients in the kitchen"
+                       class="img-fluid rounded-3" width="500" height="350" loading="lazy" />
+                </picture>
+              </div>
+              <div class="col-6 pt-4">
+                <picture>
+                  <source media="(min-width:576px)"
+                          srcset="https://images.unsplash.com/photo-1498579397066-22750a3cb424?w=500&auto=format&fit=crop&q=75"
+                          sizes="25vw" />
+                  <img src="https://images.unsplash.com/photo-1498579397066-22750a3cb424?w=300&auto=format&fit=crop&q=75"
+                       alt="Assorted fresh organic vegetables on a wooden table"
+                       class="img-fluid rounded-3" width="500" height="350" loading="lazy" />
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---- Testimonials ---- -->
+    <section class="py-5 py-lg-6 bg-white" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-label">Guest Reviews</span>
+          <h2 class="section-title" id="reviews-heading">What Our Guests Say</h2>
+          <div class="section-divider" role="presentation"></div>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col" data-aos="fade-up" data-aos-delay="0">
+            <blockquote class="dish-card h-100 p-4" style="border-top: 4px solid var(--clr-main);">
+              <p class="mb-3" style="font-style:italic; color:#444;">
+                "Hands down the best vegetarian food in the city. The quinoa salad is
+                something I dream about!"
+              </p>
+              <footer class="d-flex align-items-center gap-2" style="font-size:.88rem;">
+                <div class="icon-circle" style="background:var(--clr-pale); width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center;" aria-hidden="true">👩</div>
+                <div>
+                  <strong class="d-block" style="color:var(--clr-dark);">Sarah M.</strong>
+                  <span style="color:#888;">Regular guest</span>
+                </div>
+                <span class="ms-auto" style="color:#f9a825;" aria-label="5 out of 5 stars">★★★★★</span>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="100">
+            <blockquote class="dish-card h-100 p-4" style="border-top: 4px solid var(--clr-main);">
+              <p class="mb-3" style="font-style:italic; color:#444;">
+                "The atmosphere is warm and the staff are incredibly attentive. The
+                sautéed vege bowl is perfection."
+              </p>
+              <footer class="d-flex align-items-center gap-2" style="font-size:.88rem;">
+                <div class="icon-circle" style="background:var(--clr-pale); width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center;" aria-hidden="true">👨</div>
+                <div>
+                  <strong class="d-block" style="color:var(--clr-dark);">James T.</strong>
+                  <span style="color:#888;">Food blogger</span>
+                </div>
+                <span class="ms-auto" style="color:#f9a825;" aria-label="5 out of 5 stars">★★★★★</span>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="col" data-aos="fade-up" data-aos-delay="200">
+            <blockquote class="dish-card h-100 p-4" style="border-top: 4px solid var(--clr-main);">
+              <p class="mb-3" style="font-style:italic; color:#444;">
+                "Finally a place that proves plant-based food can be exciting, filling,
+                and absolutely delicious!"
+              </p>
+              <footer class="d-flex align-items-center gap-2" style="font-size:.88rem;">
+                <div class="icon-circle" style="background:var(--clr-pale); width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center;" aria-hidden="true">👩</div>
+                <div>
+                  <strong class="d-block" style="color:var(--clr-dark);">Priya K.</strong>
+                  <span style="color:#888;">Monthly visitor</span>
+                </div>
+                <span class="ms-auto" style="color:#f9a825;" aria-label="5 out of 5 stars">★★★★★</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <span class="footer-brand">🌿 Green Garden</span>
+          <p style="font-size:.9rem; color:rgba(255,255,255,.6); max-width:300px;">
+            A vegetarian restaurant focused on fresh, healthy and locally sourced
+            ingredients. Open daily 11 am – 10 pm.
+          </p>
+          <nav class="footer-social mt-3" aria-label="Social media links">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+          </nav>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Navigate</h5>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a href="index.html">Home</a></li>
+            <li class="mb-1"><a href="menu.html">Menu</a></li>
+            <li class="mb-1"><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Hours</h5>
+          <ul class="list-unstyled" style="font-size:.9rem; color:rgba(255,255,255,.6);">
+            <li>Mon–Fri: 11 am – 10 pm</li>
+            <li>Saturday: 10 am – 11 pm</li>
+            <li>Sunday: 10 am – 9 pm</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Contact</h5>
+          <address style="font-style:normal; font-size:.9rem; color:rgba(255,255,255,.6);">
+            <p class="mb-1"><i class="bi bi-telephone me-2" aria-hidden="true"></i>+1 (438) 899-9996</p>
+            <p class="mb-1"><i class="bi bi-envelope me-2" aria-hidden="true"></i>vegetarianfood@example.com</p>
+            <p><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>123 Garden Lane, Ottawa, ON</p>
+          </address>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <p class="footer-copy text-center mb-0">
+        &copy; 2026 Green Garden Restaurant. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button id="scrollTop" aria-label="Scroll to top" title="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>

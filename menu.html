@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore the full Green Garden Restaurant menu — appetizers, mains, and desserts made from organic, locally sourced ingredients." />
+  <title>Menu | Green Garden Restaurant</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="css/main.css" rel="stylesheet" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ======== NAVBAR ======== -->
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html" aria-label="Green Garden Restaurant — go to home">
+          <span class="leaf-icon" aria-hidden="true"><span>🌿</span></span>
+          Green Garden
+        </a>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="menu.html">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary ms-lg-3 mt-2 mt-lg-0">Reserve a Table</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ---- Menu Hero ---- -->
+    <section class="menu-hero" aria-label="Menu page header">
+      <div class="container">
+        <div data-aos="fade-up" data-aos-duration="700">
+          <span class="section-label" style="background:rgba(255,255,255,.18); color:#c8e6c9;">Our Kitchen</span>
+          <h1 class="mt-2 mb-3">Our Menu</h1>
+          <p class="mx-auto" style="max-width:540px;">
+            Every dish is crafted fresh daily using seasonal, organic, and locally
+            sourced produce. Hover any dish to see details.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---- Menu Tabs ---- -->
+    <section class="py-5 py-lg-6" aria-labelledby="menu-heading">
+      <div class="container">
+        <h2 class="visually-hidden" id="menu-heading">Full menu by category</h2>
+
+        <!-- Tab Navigation -->
+        <div class="menu-tabs text-center mb-5" data-aos="fade-up">
+          <ul class="nav nav-pills justify-content-center" id="menuTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="appetizers-tab" data-bs-toggle="pill"
+                      data-bs-target="#appetizers" type="button" role="tab"
+                      aria-controls="appetizers" aria-selected="true">
+                🥗 Appetizers
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="mains-tab" data-bs-toggle="pill"
+                      data-bs-target="#mains" type="button" role="tab"
+                      aria-controls="mains" aria-selected="false">
+                🍲 Main Courses
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="desserts-tab" data-bs-toggle="pill"
+                      data-bs-target="#desserts" type="button" role="tab"
+                      aria-controls="desserts" aria-selected="false">
+                🍮 Desserts
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="tab-content" id="menuTabContent">
+
+          <!-- ---- APPETIZERS ---- -->
+          <div class="tab-pane fade show active" id="appetizers" role="tabpanel" aria-labelledby="appetizers-tab">
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+
+              <div class="col" data-aos="fade-up" data-aos-delay="0">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&auto=format&fit=crop&q=75"
+                            sizes="90px" />
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=180&auto=format&fit=crop&q=75"
+                         alt="Fresh chicken salad with greens" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Salad</span>
+                    <h3 class="item-name">Chicken Salad</h3>
+                    <p class="item-desc">Crispy romaine, grilled strips, cherry tomatoes and lemon vinaigrette.</p>
+                    <span class="item-price">$9.99</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col" data-aos="fade-up" data-aos-delay="60">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="https://images.unsplash.com/photo-1519996529931-28324d5a630e?w=300&auto=format&fit=crop&q=75"
+                            sizes="90px" />
+                    <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?w=180&auto=format&fit=crop&q=75"
+                         alt="Garden salad with mixed greens and tomatoes" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Salad</span>
+                    <h3 class="item-name">Garden Salad</h3>
+                    <p class="item-desc">Mixed greens, cucumber, radish, and house herb dressing.</p>
+                    <span class="item-price">$8.99</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col" data-aos="fade-up" data-aos-delay="120">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="images/ruch chicken bowl.png"
+                            sizes="90px" />
+                    <img src="images/ruch ckicken bowl.png"
+                         alt="Crispy spring rolls with dipping sauce" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Starter</span>
+                    <h3 class="item-name">Spring Rolls</h3>
+                    <p class="item-desc">Crispy vegetable rolls with sweet chilli and peanut dipping sauces.</p>
+                    <span class="item-price">$7.99</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col" data-aos="fade-up" data-aos-delay="180">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="images/quinoa salad.png"
+                            sizes="90px" />
+                    <img src="images/quinoa salad.png"
+                         alt="Quinoa salad with colourful vegetables" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Salad</span>
+                    <h3 class="item-name">Quinoa Salad</h3>
+                    <p class="item-desc">Tri-colour quinoa, roasted chickpeas, cucumber and tahini drizzle.</p>
+                    <span class="item-price">$11.99</span>
+                  </div>
+                </article>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- ---- MAIN COURSES ---- -->
+          <div class="tab-pane fade" id="mains" role="tabpanel" aria-labelledby="mains-tab">
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+
+              <div class="col" data-aos="fade-up" data-aos-delay="0">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="https://images.unsplash.com/photo-1604152135912-04a022e23696?w=300&auto=format&fit=crop&q=75"
+                            sizes="90px" />
+                    <img src="https://images.unsplash.com/photo-1604152135912-04a022e23696?w=180&auto=format&fit=crop&q=75"
+                         alt="Runch chicken bowl with rice and vegetables" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Bowl</span>
+                    <h3 class="item-name">Runch Chicken Bowl</h3>
+                    <p class="item-desc">Brown rice, roasted vegetables, avocado and house herb sauce.</p>
+                    <span class="item-price">$13.99</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col" data-aos="fade-up" data-aos-delay="60">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="images/sauted vege.png"
+                            sizes="90px" />
+                    <img src="images/sauted vege.png"
+                         alt="Sautéed vegetable medley" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Vegetable</span>
+                    <h3 class="item-name">Sautéed Vege</h3>
+                    <p class="item-desc">Seasonal vegetables, garlic, olive oil, fresh garden herbs. Served with rice.</p>
+                    <span class="item-price">$10.99</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col" data-aos="fade-up" data-aos-delay="120">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="https://images.unsplash.com/photo-1555244162-803834f70033?w=300&auto=format&fit=crop&q=75"
+                            sizes="90px" />
+                    <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=180&auto=format&fit=crop&q=75"
+                         alt="Green curry with tofu and vegetables" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Curry</span>
+                    <h3 class="item-name">Green Tofu Curry</h3>
+                    <p class="item-desc">Silken tofu in aromatic green curry with coconut milk, served with jasmine rice.</p>
+                    <span class="item-price">$14.99</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col" data-aos="fade-up" data-aos-delay="180">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=300&auto=format&fit=crop&q=75"
+                            sizes="90px" />
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=180&auto=format&fit=crop&q=75"
+                         alt="Pasta primavera with fresh vegetables" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Pasta</span>
+                    <h3 class="item-name">Pasta Primavera</h3>
+                    <p class="item-desc">Wholegrain pasta, spring vegetables, cherry tomatoes and basil pesto.</p>
+                    <span class="item-price">$12.99</span>
+                  </div>
+                </article>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- ---- DESSERTS ---- -->
+          <div class="tab-pane fade" id="desserts" role="tabpanel" aria-labelledby="desserts-tab">
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+
+              <div class="col" data-aos="fade-up" data-aos-delay="0">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="images/paan mousse.png"
+                            sizes="90px" />
+                    <img src="images/paan mousse.png"
+                         alt="Chocolate paan mousse dessert" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Mousse</span>
+                    <h3 class="item-name">Paan Mousse</h3>
+                    <p class="item-desc">Light, airy mousse infused with paan (betel leaf) and cardamom.</p>
+                    <span class="item-price">$8.99</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col" data-aos="fade-up" data-aos-delay="60">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="images/flan coco.png"
+                            sizes="90px" />
+                    <img src="images/flan coco.png"
+                         alt="Flan coconut dessert with caramel sauce" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Flan</span>
+                    <h3 class="item-name">Flan Coco</h3>
+                    <p class="item-desc">Classic coconut flan with caramel sauce, a tropical twist on a timeless dessert.</p>
+                    <span class="item-price">$7.99</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col" data-aos="fade-up" data-aos-delay="120">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=300&auto=format&fit=crop&q=75"
+                            sizes="90px" />
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=180&auto=format&fit=crop&q=75"
+                         alt="Fresh fruit sorbet" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Frozen</span>
+                    <h3 class="item-name">Mango Sorbet</h3>
+                    <p class="item-desc">Dairy-free Alphonso mango sorbet with a hint of chilli and lime zest.</p>
+                    <span class="item-price">$6.99</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col" data-aos="fade-up" data-aos-delay="180">
+                <article class="menu-item-card">
+                  <picture>
+                    <source media="(min-width:576px)"
+                            srcset="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=300&auto=format&fit=crop&q=75"
+                            sizes="90px" />
+                    <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=180&auto=format&fit=crop&q=75"
+                         alt="Chia pudding with berries and granola" width="300" height="300" loading="lazy" />
+                  </picture>
+                  <div class="item-info">
+                    <span class="dish-tag">Pudding</span>
+                    <h3 class="item-name">Chia Berry Pudding</h3>
+                    <p class="item-desc">Overnight chia pudding layered with mixed berries and house granola.</p>
+                    <span class="item-price">$7.49</span>
+                  </div>
+                </article>
+              </div>
+
+            </div>
+          </div>
+
+        </div><!-- /tab-content -->
+
+        <!-- CTA Banner -->
+        <div class="about-strip rounded-4 mt-5 py-4 px-4 text-center" data-aos="fade-up">
+          <h3 class="mb-2" style="color:#e8f5e9;">Ready to Order?</h3>
+          <p style="color:rgba(255,255,255,.8);" class="mb-3">
+            Visit us in person or call ahead to reserve your table.
+          </p>
+          <a href="contact.html" class="btn btn-accent">Book a Table</a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <span class="footer-brand">🌿 Green Garden</span>
+          <p style="font-size:.9rem; color:rgba(255,255,255,.6); max-width:300px;">
+            A vegetarian restaurant focused on fresh, healthy and locally sourced
+            ingredients. Open daily 11 am – 10 pm.
+          </p>
+          <nav class="footer-social mt-3" aria-label="Social media links">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+          </nav>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Navigate</h5>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a href="index.html">Home</a></li>
+            <li class="mb-1"><a href="menu.html">Menu</a></li>
+            <li class="mb-1"><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Hours</h5>
+          <ul class="list-unstyled" style="font-size:.9rem; color:rgba(255,255,255,.6);">
+            <li>Mon–Fri: 11 am – 10 pm</li>
+            <li>Saturday: 10 am – 11 pm</li>
+            <li>Sunday: 10 am – 9 pm</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Contact</h5>
+          <address style="font-style:normal; font-size:.9rem; color:rgba(255,255,255,.6);">
+            <p class="mb-1"><i class="bi bi-telephone me-2" aria-hidden="true"></i>+1 (438) 899-9996</p>
+            <p class="mb-1"><i class="bi bi-envelope me-2" aria-hidden="true"></i>vegetarianfood@example.com</p>
+            <p><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>123 Garden Lane, Ottawa, ON</p>
+          </address>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <p class="footer-copy text-center mb-0">
+        &copy; 2026 Green Garden Restaurant. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <button id="scrollTop" aria-label="Scroll to top" title="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
